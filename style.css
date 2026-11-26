@@ -149,7 +149,7 @@ h1 {
 
 .level b {
     margin-left: 7px;
-    color: var(--lime);
+    color: var(--coral);
     font: 9px var(--mono);
 }
 
@@ -163,7 +163,8 @@ h1 {
     color: white;
 }
 
-.level.active span {
+.level.active span,
+.level.active b {
     color: var(--lime);
 }
 
