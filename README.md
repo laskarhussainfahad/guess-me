@@ -5,6 +5,8 @@
 <p align="center"><i>Limited questions. Unlimited thinking.</i></p>
 
 <p align="center">
+  <a href="https://guess-me-phi.vercel.app/"><b>Play it live</b></a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="#how-to-play">How to play</a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="#run-it-on-your-computer">Run it locally</a>
